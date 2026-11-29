@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T23:43:59Z",
+ "updated": "2026-11-29T07:38:17Z",
  "accounts": [],
  "events": [
   {
@@ -175,51 +175,31 @@
  ],
  "trends": [
   {
+   "name": "#Pazar",
+   "count": null
+  },
+  {
+   "name": "#KademeninSesiKartalda",
+   "count": null
+  },
+  {
+   "name": "#PPFHemenEksiksizTasfiye",
+   "count": null
+  },
+  {
+   "name": "#bolu",
+   "count": null
+  },
+  {
+   "name": "#FaturasıBize",
+   "count": null
+  },
+  {
+   "name": "PUBG Mobile",
+   "count": null
+  },
+  {
    "name": "Fernando Muslera",
-   "count": null
-  },
-  {
-   "name": "Vini",
-   "count": null
-  },
-  {
-   "name": "Mourinho",
-   "count": null
-  },
-  {
-   "name": "#agitkabayel",
-   "count": null
-  },
-  {
-   "name": "#AnaParamiziAlamadikAlgiVar",
-   "count": null
-  },
-  {
-   "name": "#HisseveSerbestFonlaraParaYOK",
-   "count": null
-  },
-  {
-   "name": "#FatmaBetulAnaParaFaizleAldi",
-   "count": null
-  },
-  {
-   "name": "#GündemÖtesi",
-   "count": null
-  },
-  {
-   "name": "Ardayı",
-   "count": null
-  },
-  {
-   "name": "Bellingham",
-   "count": null
-  },
-  {
-   "name": "Alperen",
-   "count": null
-  },
-  {
-   "name": "DevletBahceli FonMagdurunuDUY",
    "count": null
   },
   {
@@ -227,11 +207,31 @@
    "count": null
   },
   {
-   "name": "AHMET EMRE",
+   "name": "Burhanettin Duran",
    "count": null
   },
   {
-   "name": "Los Angeles",
+   "name": "Günaydınlar",
+   "count": null
+  },
+  {
+   "name": "Çayeli",
+   "count": null
+  },
+  {
+   "name": "genç liderler zirvesi",
+   "count": null
+  },
+  {
+   "name": "Vini",
+   "count": null
+  },
+  {
+   "name": "DevletBahceli FonMagdurunuDUY",
+   "count": null
+  },
+  {
+   "name": "Beşiktaş",
    "count": null
   }
  ],
