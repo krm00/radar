@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T13:55:13Z",
+ "updated": "2026-12-01T05:52:04Z",
  "accounts": [],
  "events": [
   {
@@ -175,19 +175,23 @@
  ],
  "trends": [
   {
+   "name": "#BJKvGS",
+   "count": null
+  },
+  {
+   "name": "#salı",
+   "count": null
+  },
+  {
    "name": "Ekrem İmamoğlu",
    "count": null
   },
   {
-   "name": "Traktör",
+   "name": "Ndidi",
    "count": null
   },
   {
-   "name": "#PPFParaPiyasasiFonunuTamOde",
-   "count": null
-  },
-  {
-   "name": "Belçika",
+   "name": "#Diploma",
    "count": null
   },
   {
@@ -195,43 +199,39 @@
    "count": null
   },
   {
-   "name": "#1AralıkMeclisZiyareti",
+   "name": "#Aralık",
    "count": null
   },
   {
-   "name": "Kırmızı Kart",
+   "name": "Lemina",
    "count": null
   },
   {
-   "name": "#FonTasfiyeMagdurları",
+   "name": "#SorularSorular",
    "count": null
   },
   {
-   "name": "Süper Lig",
+   "name": "Üniversite",
    "count": null
   },
   {
-   "name": "#HisseFonlaraTamAnaPara",
+   "name": "Oğuzhan Çakır",
    "count": null
   },
   {
-   "name": "Bein",
+   "name": "Olaitan",
    "count": null
   },
   {
-   "name": "#SerbestFonlaraTamAnaPara",
+   "name": "Muhalefet TamAnaParaSozuneOy",
    "count": null
   },
   {
-   "name": "Media Group",
+   "name": "Osimhen",
    "count": null
   },
   {
-   "name": "Özgür Özel",
-   "count": null
-  },
-  {
-   "name": "Turkcell",
+   "name": "Fonzede ErkenSeçim",
    "count": null
   }
  ],
