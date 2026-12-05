@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T22:33:55Z",
+ "updated": "2026-12-05T07:57:49Z",
  "accounts": [],
  "events": [
   {
@@ -175,27 +175,43 @@
  ],
  "trends": [
   {
-   "name": "#GSvRİZ",
+   "name": "#Cumartesi",
    "count": null
   },
   {
-   "name": "#TaşacakBuDeniz",
+   "name": "#Cumartesi",
    "count": null
   },
   {
-   "name": "#GSvÇRS",
+   "name": "#MümkünDeğil",
    "count": null
   },
   {
-   "name": "#BenimOlsana50M",
+   "name": "F-16",
    "count": null
   },
   {
-   "name": "#13AralikFonzedeistanbulda",
+   "name": "Hürmüz Boğazı",
    "count": null
   },
   {
-   "name": "Rize",
+   "name": "#DünyaMühendislerGünü",
+   "count": null
+  },
+  {
+   "name": "#Haftasonu",
+   "count": null
+  },
+  {
+   "name": "ABD'ye",
+   "count": null
+  },
+  {
+   "name": "Togg",
+   "count": null
+  },
+  {
+   "name": "Stajyer Çırak Haklı",
    "count": null
   },
   {
@@ -207,31 +223,15 @@
    "count": null
   },
   {
-   "name": "FonlardaEksiksizAnapara",
+   "name": "Audi",
    "count": null
   },
   {
-   "name": "Fadime",
+   "name": "Recep",
    "count": null
   },
   {
-   "name": "Cengiz",
-   "count": null
-  },
-  {
-   "name": "Eleni",
-   "count": null
-  },
-  {
-   "name": "Ahmet Kutucu",
-   "count": null
-  },
-  {
-   "name": "Lucas Torreira",
-   "count": null
-  },
-  {
-   "name": "Alper Yılmaz",
+   "name": "#DünyaTürkKahvesiGünü",
    "count": null
   }
  ],
