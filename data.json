@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T00:12:18Z",
+ "updated": "2026-12-06T07:45:12Z",
  "accounts": [],
  "events": [
   {
@@ -175,19 +175,11 @@
  ],
  "trends": [
   {
-   "name": "DenizUlaş NiceÖdüllere",
+   "name": "#pazar",
    "count": null
   },
   {
-   "name": "#fangville_io",
-   "count": null
-  },
-  {
-   "name": "#AzizYıldırımİstifa",
-   "count": null
-  },
-  {
-   "name": "Fenerbahçe",
+   "name": "#pazar",
    "count": null
   },
   {
@@ -195,7 +187,11 @@
    "count": null
   },
   {
-   "name": "Emre",
+   "name": "#AzizYıldırımİstifa",
+   "count": null
+  },
+  {
+   "name": "#Farkındayız",
    "count": null
   },
   {
@@ -203,7 +199,7 @@
    "count": null
   },
   {
-   "name": "#BaşkalarınınHayatı",
+   "name": "Fenerbahçe",
    "count": null
   },
   {
@@ -211,27 +207,31 @@
    "count": null
   },
   {
+   "name": "Emre",
+   "count": null
+  },
+  {
    "name": "Greenwood",
    "count": null
   },
   {
-   "name": "Lukaku",
+   "name": "Anayasa125MaddeFonTamAnaPara",
    "count": null
   },
   {
-   "name": "Adesanya",
+   "name": "Semedo",
    "count": null
   },
   {
-   "name": "İsmail",
+   "name": "Özlem Çerçioğlu",
    "count": null
   },
   {
-   "name": "Nene",
+   "name": "TumFonlarinTamAnaParasiHemen",
    "count": null
   },
   {
-   "name": "Ali Koç",
+   "name": "FonuCalanSerbestHalkHapis",
    "count": null
   }
  ],
