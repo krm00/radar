@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T13:43:27Z",
+ "updated": "2026-12-08T04:27:52Z",
  "accounts": [],
  "events": [
   {
@@ -175,7 +175,11 @@
  ],
  "trends": [
   {
-   "name": "#KartalMeydanindayiz13Aralik",
+   "name": "#salı",
+   "count": null
+  },
+  {
+   "name": "#TlyThfDohTmvDfiTp2TamOde",
    "count": null
   },
   {
@@ -183,7 +187,15 @@
    "count": null
   },
   {
-   "name": "#DalgaDümenYeniParti",
+   "name": "#13AraliktaTumMagdurKartalda",
+   "count": null
+  },
+  {
+   "name": "#KademesizBütçeyeHayır",
+   "count": null
+  },
+  {
+   "name": "Necati Akpınar",
    "count": null
   },
   {
@@ -191,7 +203,7 @@
    "count": null
   },
   {
-   "name": "#SerbestHisseFonTamAnaPara",
+   "name": "MHPFonMagdurlariniDuy",
    "count": null
   },
   {
@@ -199,39 +211,27 @@
    "count": null
   },
   {
-   "name": "MHPFonMagdurlariniDuy",
+   "name": "YılınYıldızları AtaHelin",
    "count": null
   },
   {
-   "name": "#borsadasoyulduk",
+   "name": "İNSANLIK DRAMI",
    "count": null
   },
   {
-   "name": "Battalgazipma",
+   "name": "mhpfondatamanaparasozuver",
    "count": null
   },
   {
-   "name": "Polis",
+   "name": "fonda125maddeanayasauygula",
    "count": null
   },
   {
-   "name": "Eurofighter Typhoon",
+   "name": "Hayırlı Sabahlar",
    "count": null
   },
   {
-   "name": "Dümbük",
-   "count": null
-  },
-  {
-   "name": "Yener İnce",
-   "count": null
-  },
-  {
-   "name": "AdliMahkuma ÇerçeveYasa",
-   "count": null
-  },
-  {
-   "name": "Bayer Leverkusen",
+   "name": "Gazzede İnsanı Felaket",
    "count": null
   }
  ],
