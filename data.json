@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:41:25Z",
+ "updated": "2026-12-09T05:53:27Z",
  "accounts": [],
  "events": [
   {
@@ -175,15 +175,19 @@
  ],
  "trends": [
   {
-   "name": "#Soruyorum",
+   "name": "#çarşamba",
    "count": null
   },
   {
-   "name": "#TuzluKahve",
+   "name": "Okan",
    "count": null
   },
   {
-   "name": "Susuz Yaz",
+   "name": "Çağla Tuğaltay",
+   "count": null
+  },
+  {
+   "name": "#BuMu",
    "count": null
   },
   {
@@ -191,47 +195,43 @@
    "count": null
   },
   {
-   "name": "#HisseVeSerbestFonlarAnaPara",
+   "name": "#uefamafia",
    "count": null
   },
   {
-   "name": "#FonzedeyiDuyYaSandikYaistifa",
+   "name": "Taklacı",
    "count": null
   },
   {
-   "name": "Yaparsa AkPartiYapar",
+   "name": "Uğurcan",
    "count": null
   },
   {
-   "name": "MuhalifeBaşka YandaşaBaşka",
+   "name": "Rezil",
    "count": null
   },
   {
-   "name": "GAZZE DONUYOR",
+   "name": "Yunan",
    "count": null
   },
   {
-   "name": "Gazze'ye Acil Konteyner",
+   "name": "Barış",
    "count": null
   },
   {
-   "name": "AkpDönemi ZulümDönemi",
+   "name": "Dirsek",
    "count": null
   },
   {
-   "name": "Mars Film",
+   "name": "#ASKvFB",
    "count": null
   },
   {
-   "name": "İyiKiDoğdun CihanAlbora",
+   "name": "Stajyer Çırak Eşitlik İstiyor",
    "count": null
   },
   {
-   "name": "Yaşar Güler",
-   "count": null
-  },
-  {
-   "name": "Atina",
+   "name": "Hakem",
    "count": null
   }
  ],
