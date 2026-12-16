@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T12:04:13Z",
+ "updated": "2026-12-16T05:59:28Z",
  "accounts": [],
  "events": [
   {
@@ -175,23 +175,23 @@
  ],
  "trends": [
   {
+   "name": "#Çarşamba",
+   "count": null
+  },
+  {
+   "name": "#GarantiBbvaCahilSilivriSubesi",
+   "count": null
+  },
+  {
+   "name": "#HaberinizVarMı",
+   "count": null
+  },
+  {
    "name": "#FonMagdurlariSusmayacak",
    "count": null
   },
   {
-   "name": "#HerFonaAnaParaTufe",
-   "count": null
-  },
-  {
-   "name": "#HirsizdanAlPPFyiHemenOde",
-   "count": null
-  },
-  {
-   "name": "#PixVerseV7",
-   "count": null
-  },
-  {
-   "name": "#salı",
+   "name": "#AKPartiFonzedeyiDuy",
    "count": null
   },
   {
@@ -199,7 +199,31 @@
    "count": null
   },
   {
-   "name": "Ailelerin FeryadınıDuyun",
+   "name": "Tuzlu Kahve",
+   "count": null
+  },
+  {
+   "name": "F-35",
+   "count": null
+  },
+  {
+   "name": "Çocuklar Üşümesin",
+   "count": null
+  },
+  {
+   "name": "Liderler Zirvesi",
+   "count": null
+  },
+  {
+   "name": "EşlerineSürgün AilelereCeza",
+   "count": null
+  },
+  {
+   "name": "CezaeviYollarında Kaza",
+   "count": null
+  },
+  {
+   "name": "Vahdettin",
    "count": null
   },
   {
@@ -207,31 +231,7 @@
    "count": null
   },
   {
-   "name": "Tanju Özcan",
-   "count": null
-  },
-  {
-   "name": "Atilla Çetinkaya",
-   "count": null
-  },
-  {
-   "name": "Giovanni van Bronckhorst",
-   "count": null
-  },
-  {
-   "name": "Fatih Çetinkaya",
-   "count": null
-  },
-  {
-   "name": "Fındık",
-   "count": null
-  },
-  {
-   "name": "Çerez",
-   "count": null
-  },
-  {
-   "name": "15 Aralık",
+   "name": "Hayırlı Sabahlar",
    "count": null
   }
  ],
