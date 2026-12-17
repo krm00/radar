@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T06:10:50Z",
+ "updated": "2026-12-17T13:21:20Z",
  "accounts": [],
  "events": [
   {
@@ -175,31 +175,47 @@
  ],
  "trends": [
   {
-   "name": "#Perşembe",
+   "name": "#PPFdeEndekslemeOlamaz",
    "count": null
   },
   {
-   "name": "#KademeninBütçesiNerede",
+   "name": "#CevdetYilmazOdemeYalani",
    "count": null
   },
   {
-   "name": "#AKPartiFonKriziniCozemiyor",
+   "name": "Burhanettin Duran",
    "count": null
   },
   {
-   "name": "#NeredenBakarsanBak",
+   "name": "#FondaYuzdeDoksanOdemeAlmadi",
    "count": null
   },
   {
-   "name": "#PPFlerSPKyaSesleniyor",
+   "name": "Avrupa Parlamentosu",
    "count": null
   },
   {
-   "name": "Recep Tayyip Erdoğan",
+   "name": "#16EylulTeraVeHisseMagdurlari",
    "count": null
   },
   {
-   "name": "Çocuklar Üşümesin",
+   "name": "Atilla Serin",
+   "count": null
+  },
+  {
+   "name": "#FondaAnaparaEksikOdendi",
+   "count": null
+  },
+  {
+   "name": "Rapçi Ati242",
+   "count": null
+  },
+  {
+   "name": "Kadir İnanır",
+   "count": null
+  },
+  {
+   "name": "Hermes",
    "count": null
   },
   {
@@ -207,31 +223,15 @@
    "count": null
   },
   {
-   "name": "cerenayruk fenerbahce",
+   "name": "Antalya Havalimanı'nda",
    "count": null
   },
   {
-   "name": "Trump",
+   "name": "Nihat",
    "count": null
   },
   {
-   "name": "Günaydınlar",
-   "count": null
-  },
-  {
-   "name": "Hayırlı Sabahlar",
-   "count": null
-  },
-  {
-   "name": "F-35",
-   "count": null
-  },
-  {
-   "name": "kamudafizyoterapisteksik",
-   "count": null
-  },
-  {
-   "name": "Vahdettin",
+   "name": "AKPartiFonKriziniCozemiyor",
    "count": null
   }
  ],
