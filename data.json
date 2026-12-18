@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T09:47:24Z",
+ "updated": "2026-12-18T17:44:42Z",
  "accounts": [],
  "events": [
   {
@@ -175,15 +175,35 @@
  ],
  "trends": [
   {
-   "name": "Hayırlı Cumalar",
+   "name": "#FonlardaEksikDegilTamAnaPara",
    "count": null
   },
   {
-   "name": "#TumFonlaraTamAnaPara",
+   "name": "#KASvFB",
    "count": null
   },
   {
-   "name": "#AnaparaSozuneOyOzgurOzel",
+   "name": "#KSPvFB",
+   "count": null
+  },
+  {
+   "name": "Orban",
+   "count": null
+  },
+  {
+   "name": "#sonugelmiyor",
+   "count": null
+  },
+  {
+   "name": "#Amedspor",
+   "count": null
+  },
+  {
+   "name": "Dia Saba",
+   "count": null
+  },
+  {
+   "name": "ErdemŞanlı",
    "count": null
   },
   {
@@ -191,47 +211,27 @@
    "count": null
   },
   {
-   "name": "#AnkaraDuysun",
+   "name": "Kasımpaşa - Fenerbahçe",
    "count": null
   },
   {
-   "name": "Mehmet Yarka Ailesi",
+   "name": "İsoFurtuna",
    "count": null
   },
   {
-   "name": "Arastirilsin",
+   "name": "İstanbul 13",
    "count": null
   },
   {
-   "name": "#25YılınKaybedeniEmekli",
+   "name": "Yaşar Güler",
    "count": null
   },
   {
-   "name": "Mustafa Kamil Abitoğlu",
+   "name": "Tayfun Kahraman",
    "count": null
   },
   {
-   "name": "Vatan Millet",
-   "count": null
-  },
-  {
-   "name": "Tahir Ediz",
-   "count": null
-  },
-  {
-   "name": "Okan Terzi",
-   "count": null
-  },
-  {
-   "name": "Hasan Tüncel",
-   "count": null
-  },
-  {
-   "name": "EhliyetYok GeçimYok",
-   "count": null
-  },
-  {
-   "name": "4 Ocak'ta Meclis'e",
+   "name": "İrfan Can",
    "count": null
   }
  ],
