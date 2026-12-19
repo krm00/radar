@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T19:08:50Z",
+ "updated": "2026-12-19T23:55:12Z",
  "accounts": [],
  "events": [
   {
@@ -175,7 +175,27 @@
  ],
  "trends": [
   {
-   "name": "#GSvALN",
+   "name": "#deprem",
+   "count": null
+  },
+  {
+   "name": "Van'da 5.7",
+   "count": null
+  },
+  {
+   "name": "Van'ın Muradiye",
+   "count": null
+  },
+  {
+   "name": "Geçmiş Olsun",
+   "count": null
+  },
+  {
+   "name": "Okan",
+   "count": null
+  },
+  {
+   "name": "Ufuk Karcı",
    "count": null
   },
   {
@@ -183,7 +203,27 @@
    "count": null
   },
   {
+   "name": "#GazaIsFreezing",
+   "count": null
+  },
+  {
+   "name": "GAZZE DONUYOR",
+   "count": null
+  },
+  {
+   "name": "#GSvALN",
+   "count": null
+  },
+  {
+   "name": "Tel Aviv'de",
+   "count": null
+  },
+  {
    "name": "Eren",
+   "count": null
+  },
+  {
+   "name": "#AFAD",
    "count": null
   },
   {
@@ -191,47 +231,7 @@
    "count": null
   },
   {
-   "name": "Alanya",
-   "count": null
-  },
-  {
-   "name": "Uğur Uçar",
-   "count": null
-  },
-  {
-   "name": "Deniz Gül",
-   "count": null
-  },
-  {
    "name": "#TumFonlardaTamAnaParaOde",
-   "count": null
-  },
-  {
-   "name": "#Okanburukistifa",
-   "count": null
-  },
-  {
-   "name": "#TmsfEmreTezmeneElkoy",
-   "count": null
-  },
-  {
-   "name": "#imzalama",
-   "count": null
-  },
-  {
-   "name": "Singo",
-   "count": null
-  },
-  {
-   "name": "Torreira",
-   "count": null
-  },
-  {
-   "name": "Batrakov",
-   "count": null
-  },
-  {
-   "name": "AdaletIçin Meydanlardayız",
    "count": null
   }
  ],
