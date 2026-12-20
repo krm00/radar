@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:55:12Z",
+ "updated": "2026-12-20T05:14:23Z",
  "accounts": [],
  "events": [
   {
@@ -175,7 +175,23 @@
  ],
  "trends": [
   {
+   "name": "#GSvALN",
+   "count": null
+  },
+  {
    "name": "#deprem",
+   "count": null
+  },
+  {
+   "name": "#pazar",
+   "count": null
+  },
+  {
+   "name": "#KademeMeydanaçağırıyor",
+   "count": null
+  },
+  {
+   "name": "#TumFonlardaTamAnaParaOde",
    "count": null
   },
   {
@@ -187,15 +203,23 @@
    "count": null
   },
   {
-   "name": "Geçmiş Olsun",
+   "name": "Eren",
    "count": null
   },
   {
-   "name": "Okan",
+   "name": "Uğur Uçar",
    "count": null
   },
   {
-   "name": "Ufuk Karcı",
+   "name": "Alanya",
+   "count": null
+  },
+  {
+   "name": "stajyer çırağın alınteri",
+   "count": null
+  },
+  {
+   "name": "Deniz Gül",
    "count": null
   },
   {
@@ -203,35 +227,11 @@
    "count": null
   },
   {
-   "name": "#GazaIsFreezing",
-   "count": null
-  },
-  {
-   "name": "GAZZE DONUYOR",
-   "count": null
-  },
-  {
-   "name": "#GSvALN",
-   "count": null
-  },
-  {
-   "name": "Tel Aviv'de",
-   "count": null
-  },
-  {
-   "name": "Eren",
-   "count": null
-  },
-  {
-   "name": "#AFAD",
-   "count": null
-  },
-  {
    "name": "Barış",
    "count": null
   },
   {
-   "name": "#TumFonlardaTamAnaParaOde",
+   "name": "GAZZE DONUYOR",
    "count": null
   }
  ],
