@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T19:22:45Z",
+ "updated": "2026-12-21T00:27:24Z",
  "accounts": [],
  "events": [
   {
@@ -175,39 +175,31 @@
  ],
  "trends": [
   {
+   "name": "#FonVurgunu",
+   "count": null
+  },
+  {
+   "name": "21 Aralık",
+   "count": null
+  },
+  {
+   "name": "#Daha17",
+   "count": null
+  },
+  {
    "name": "#OzlemZenginFonzedeHemenOde",
    "count": null
   },
   {
-   "name": "#BJKvRİZ",
+   "name": "#illüzyon8M",
    "count": null
   },
   {
-   "name": "#FONuOdeHIRSIZIkoruma",
+   "name": "#FundsRobTheTurkishPeople",
    "count": null
   },
   {
-   "name": "Efe İllüzyondaNerede",
-   "count": null
-  },
-  {
-   "name": "Cerny",
-   "count": null
-  },
-  {
-   "name": "Orkun",
-   "count": null
-  },
-  {
-   "name": "#BJKvÇRS",
-   "count": null
-  },
-  {
-   "name": "#KadınaŞiddeteHayır",
-   "count": null
-  },
-  {
-   "name": "Dusan Vlahovic",
+   "name": "Beşiktaş",
    "count": null
   },
   {
@@ -215,23 +207,31 @@
    "count": null
   },
   {
-   "name": "Tebrikler Beşiktaş'ım",
+   "name": "Gülben",
    "count": null
   },
   {
-   "name": "Mithat",
+   "name": "Nilay",
    "count": null
   },
   {
-   "name": "Manchester United",
+   "name": "Ayşe",
    "count": null
   },
   {
-   "name": "Vincenzo Italiano",
+   "name": "Orkun",
    "count": null
   },
   {
-   "name": "Olaitan",
+   "name": "Satoshi",
+   "count": null
+  },
+  {
+   "name": "Ertuğrul Doğan",
+   "count": null
+  },
+  {
+   "name": "Cerny",
    "count": null
   }
  ],
