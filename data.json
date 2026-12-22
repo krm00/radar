@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:08:24Z",
+ "updated": "2026-12-22T02:43:12Z",
  "accounts": [],
  "events": [
   {
@@ -175,39 +175,7 @@
  ],
  "trends": [
   {
-   "name": "#TSvKS",
-   "count": null
-  },
-  {
-   "name": "Altıüstü",
-   "count": null
-  },
-  {
-   "name": "#AKPartiOzlemZengineKulakVer",
-   "count": null
-  },
-  {
-   "name": "#UzakŞehir",
-   "count": null
-  },
-  {
-   "name": "Kocaeli",
-   "count": null
-  },
-  {
-   "name": "Dolandırıcı OnurYumuşak",
-   "count": null
-  },
-  {
-   "name": "#FonzedeninUmuduKilicdaroglu",
-   "count": null
-  },
-  {
-   "name": "Mustafa",
-   "count": null
-  },
-  {
-   "name": "#TSvKOC",
+   "name": "#Konya",
    "count": null
   },
   {
@@ -215,7 +183,35 @@
    "count": null
   },
   {
-   "name": "Berkan",
+   "name": "#EşrefTek",
+   "count": null
+  },
+  {
+   "name": "#TSvKS",
+   "count": null
+  },
+  {
+   "name": "#AKPartiOzlemZengineKulakVer",
+   "count": null
+  },
+  {
+   "name": "#altıüstüistanbul",
+   "count": null
+  },
+  {
+   "name": "Kuveyt",
+   "count": null
+  },
+  {
+   "name": "Kocaeli",
+   "count": null
+  },
+  {
+   "name": "Boteli",
+   "count": null
+  },
+  {
+   "name": "Mustafa",
    "count": null
   },
   {
@@ -223,15 +219,19 @@
    "count": null
   },
   {
-   "name": "Konya'da 5",
-   "count": null
-  },
-  {
-   "name": "21 Aralık",
+   "name": "ElGiz",
    "count": null
   },
   {
    "name": "Cabral",
+   "count": null
+  },
+  {
+   "name": "Hamsi",
+   "count": null
+  },
+  {
+   "name": "AFAD",
    "count": null
   }
  ],
