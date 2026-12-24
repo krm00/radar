@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T01:31:45Z",
+ "updated": "2026-12-24T10:35:28Z",
  "accounts": [],
  "events": [
   {
@@ -175,15 +175,47 @@
  ],
  "trends": [
   {
-   "name": "#Yeraltı",
+   "name": "#OzgurOzelFonzedeninYaninda",
    "count": null
   },
   {
-   "name": "#GSvMUŞ",
+   "name": "#FonVurgununda100gun",
    "count": null
   },
   {
-   "name": "#FONihanetinde99GünOldu",
+   "name": "YeniPartiFonzedeyeSozVerdi",
+   "count": null
+  },
+  {
+   "name": "#EmekliAffetmez",
+   "count": null
+  },
+  {
+   "name": "#Perşembe",
+   "count": null
+  },
+  {
+   "name": "#Affetmeyecek5000Kısmi",
+   "count": null
+  },
+  {
+   "name": "CAATSA",
+   "count": null
+  },
+  {
+   "name": "Milli Savunma Bakanlığı",
+   "count": null
+  },
+  {
+   "name": "SandıktaDeğil ŞimdiHatırlayın",
+   "count": null
+  },
+  {
+   "name": "KORKUT 25",
+   "count": null
+  },
+  {
+   "name": "Christmas",
    "count": null
   },
   {
@@ -191,47 +223,15 @@
    "count": null
   },
   {
-   "name": "#FonlardaAlınTerimizCalindi",
+   "name": "Umut Nayir",
    "count": null
   },
   {
-   "name": "Berat Luş",
+   "name": "Cumhurbaşkanı Kararı",
    "count": null
   },
   {
-   "name": "#Çırak2",
-   "count": null
-  },
-  {
-   "name": "Deniz",
-   "count": null
-  },
-  {
-   "name": "Jankat",
-   "count": null
-  },
-  {
-   "name": "Ada Yüzgeç",
-   "count": null
-  },
-  {
-   "name": "Nhaga",
-   "count": null
-  },
-  {
-   "name": "İlkay",
-   "count": null
-  },
-  {
-   "name": "Muşspor",
-   "count": null
-  },
-  {
-   "name": "Leroy Sane",
-   "count": null
-  },
-  {
-   "name": "Sultan",
+   "name": "Noel",
    "count": null
   }
  ],
