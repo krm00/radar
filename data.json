@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:35:28Z",
+ "updated": "2026-12-24T18:52:44Z",
  "accounts": [],
  "events": [
   {
@@ -175,43 +175,47 @@
  ],
  "trends": [
   {
-   "name": "#OzgurOzelFonzedeninYaninda",
+   "name": "#MehmetSimsekFonuBilmiyor",
    "count": null
   },
   {
-   "name": "#FonVurgununda100gun",
+   "name": "#KAAN",
    "count": null
   },
   {
-   "name": "YeniPartiFonzedeyeSozVerdi",
+   "name": "#Karakuyu",
    "count": null
   },
   {
-   "name": "#EmekliAffetmez",
+   "name": "#EkoSistem",
    "count": null
   },
   {
-   "name": "#Perşembe",
+   "name": "#TürkiyeFurkanıSevdi",
    "count": null
   },
   {
-   "name": "#Affetmeyecek5000Kısmi",
+   "name": "SuçDeğil HayırOrgütü",
    "count": null
   },
   {
-   "name": "CAATSA",
+   "name": "FurkanHareketi Tertemizdir",
    "count": null
   },
   {
-   "name": "Milli Savunma Bakanlığı",
+   "name": "Media Markt",
    "count": null
   },
   {
-   "name": "SandıktaDeğil ŞimdiHatırlayın",
+   "name": "Poku",
    "count": null
   },
   {
-   "name": "KORKUT 25",
+   "name": "Gök Vatan",
+   "count": null
+  },
+  {
+   "name": "RezilligeSonVer PastelFilm",
    "count": null
   },
   {
@@ -219,19 +223,15 @@
    "count": null
   },
   {
-   "name": "COVID-19",
+   "name": "KanalD ArLeyeDegerVer",
    "count": null
   },
   {
-   "name": "Umut Nayir",
+   "name": "MilanÖnder Crushta",
    "count": null
   },
   {
-   "name": "Cumhurbaşkanı Kararı",
-   "count": null
-  },
-  {
-   "name": "Noel",
+   "name": "Kartal Kayra Yılmaz",
    "count": null
   }
  ],
