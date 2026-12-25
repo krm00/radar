@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T01:25:14Z",
+ "updated": "2026-12-25T10:44:23Z",
  "accounts": [],
  "events": [
   {
@@ -175,19 +175,35 @@
  ],
  "trends": [
   {
-   "name": "#KAAN",
+   "name": "#TamAnaParaYoksaSandik",
    "count": null
   },
   {
-   "name": "#MehmetSimsekFonuBilmiyor",
+   "name": "#YeniPartiFonzedeninYaninda",
    "count": null
   },
   {
-   "name": "#SırGibi",
+   "name": "#KademeTavizVermez",
    "count": null
   },
   {
-   "name": "#HatıranYeter",
+   "name": "Hayırlı Cumalar",
+   "count": null
+  },
+  {
+   "name": "OzgurOzelTamAnaparaDedi",
+   "count": null
+  },
+  {
+   "name": "İsmet İnönü",
+   "count": null
+  },
+  {
+   "name": "#EmekliyeSözdeZam",
+   "count": null
+  },
+  {
+   "name": "#HarryPotter",
    "count": null
   },
   {
@@ -195,43 +211,27 @@
    "count": null
   },
   {
-   "name": "Endonezya'ya",
+   "name": "Anıtkabir'de",
    "count": null
   },
   {
-   "name": "#GüneşliGünler",
+   "name": "Akın Gürlek",
    "count": null
   },
   {
-   "name": "Rashica",
+   "name": "Noel",
    "count": null
   },
   {
-   "name": "Hatıra Kartı",
+   "name": "Cumamız",
    "count": null
   },
   {
-   "name": "S-400",
+   "name": "Başbakanı",
    "count": null
   },
   {
-   "name": "Vileda",
-   "count": null
-  },
-  {
-   "name": "Eskişehir",
-   "count": null
-  },
-  {
-   "name": "Poku",
-   "count": null
-  },
-  {
-   "name": "Mutlu Noeller",
-   "count": null
-  },
-  {
-   "name": "Suat Kılıç",
+   "name": "Putin",
    "count": null
   }
  ],
