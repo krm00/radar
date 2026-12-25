@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T18:52:44Z",
+ "updated": "2026-12-25T01:25:14Z",
  "accounts": [],
  "events": [
   {
@@ -175,47 +175,19 @@
  ],
  "trends": [
   {
-   "name": "#MehmetSimsekFonuBilmiyor",
-   "count": null
-  },
-  {
    "name": "#KAAN",
    "count": null
   },
   {
-   "name": "#Karakuyu",
+   "name": "#MehmetSimsekFonuBilmiyor",
    "count": null
   },
   {
-   "name": "#EkoSistem",
+   "name": "#SırGibi",
    "count": null
   },
   {
-   "name": "#TürkiyeFurkanıSevdi",
-   "count": null
-  },
-  {
-   "name": "SuçDeğil HayırOrgütü",
-   "count": null
-  },
-  {
-   "name": "FurkanHareketi Tertemizdir",
-   "count": null
-  },
-  {
-   "name": "Media Markt",
-   "count": null
-  },
-  {
-   "name": "Poku",
-   "count": null
-  },
-  {
-   "name": "Gök Vatan",
-   "count": null
-  },
-  {
-   "name": "RezilligeSonVer PastelFilm",
+   "name": "#HatıranYeter",
    "count": null
   },
   {
@@ -223,15 +195,43 @@
    "count": null
   },
   {
-   "name": "KanalD ArLeyeDegerVer",
+   "name": "Endonezya'ya",
    "count": null
   },
   {
-   "name": "MilanÖnder Crushta",
+   "name": "#GüneşliGünler",
    "count": null
   },
   {
-   "name": "Kartal Kayra Yılmaz",
+   "name": "Rashica",
+   "count": null
+  },
+  {
+   "name": "Hatıra Kartı",
+   "count": null
+  },
+  {
+   "name": "S-400",
+   "count": null
+  },
+  {
+   "name": "Vileda",
+   "count": null
+  },
+  {
+   "name": "Eskişehir",
+   "count": null
+  },
+  {
+   "name": "Poku",
+   "count": null
+  },
+  {
+   "name": "Mutlu Noeller",
+   "count": null
+  },
+  {
+   "name": "Suat Kılıç",
    "count": null
   }
  ],
