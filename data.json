@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T17:43:00Z",
+ "updated": "2026-12-26T21:58:46Z",
  "accounts": [],
  "events": [
   {
@@ -175,7 +175,19 @@
  ],
  "trends": [
   {
+   "name": "#DoiDebut",
+   "count": null
+  },
+  {
    "name": "#FonzedeicerideHirsizDisarida",
+   "count": null
+  },
+  {
+   "name": "#HappyAkınDay",
+   "count": null
+  },
+  {
+   "name": "#GündemÖtesi",
    "count": null
   },
   {
@@ -183,55 +195,43 @@
    "count": null
   },
   {
+   "name": "Turkcell",
+   "count": null
+  },
+  {
    "name": "İzmir",
    "count": null
   },
   {
-   "name": "Ziraat Bankası",
+   "name": "Gül Baba",
    "count": null
   },
   {
-   "name": "#FoncuYunusArinciHapse",
+   "name": "#uzmel",
    "count": null
   },
   {
-   "name": "SuçDeğil SusDosyası",
+   "name": "Donnarumma",
    "count": null
   },
   {
-   "name": "Siber Operasyon",
+   "name": "Kadıköyden Yükselen Ses",
    "count": null
   },
   {
-   "name": "#HerkesBiliyor",
+   "name": "Hull City",
    "count": null
   },
   {
-   "name": "#AFlowerInGaza",
+   "name": "Bağdat",
    "count": null
   },
   {
-   "name": "#PPFMevduattirAraliktaOde",
+   "name": "Acun Ilıcalı",
    "count": null
   },
   {
-   "name": "Transfer",
-   "count": null
-  },
-  {
-   "name": "Ömer Erdoğan",
-   "count": null
-  },
-  {
-   "name": "Hırsızlar",
-   "count": null
-  },
-  {
-   "name": "Ertan Aydın",
-   "count": null
-  },
-  {
-   "name": "YektaNazın HikayesiniYaz",
+   "name": "Kuzey Makedonya",
    "count": null
   }
  ],
