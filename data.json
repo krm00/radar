@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:58:46Z",
+ "updated": "2026-12-27T05:56:04Z",
  "accounts": [],
  "events": [
   {
@@ -175,7 +175,11 @@
  ],
  "trends": [
   {
-   "name": "#DoiDebut",
+   "name": "#SeedanceOnScreen",
+   "count": null
+  },
+  {
+   "name": "#pazar",
    "count": null
   },
   {
@@ -183,11 +187,11 @@
    "count": null
   },
   {
-   "name": "#HappyAkınDay",
+   "name": "İzmir",
    "count": null
   },
   {
-   "name": "#GündemÖtesi",
+   "name": "#TamAnaParaHisseSerbestFonlara",
    "count": null
   },
   {
@@ -195,43 +199,39 @@
    "count": null
   },
   {
-   "name": "Turkcell",
+   "name": "#foncuyunusarincihapse",
    "count": null
   },
   {
-   "name": "İzmir",
+   "name": "pinek beyoğlu",
    "count": null
   },
   {
-   "name": "Gül Baba",
+   "name": "siber operasyon",
    "count": null
   },
   {
-   "name": "#uzmel",
+   "name": "Harry Potter",
    "count": null
   },
   {
-   "name": "Donnarumma",
+   "name": "Ziraat Bankası",
    "count": null
   },
   {
-   "name": "Kadıköyden Yükselen Ses",
+   "name": "hayırlı cumalar",
    "count": null
   },
   {
-   "name": "Hull City",
+   "name": "Christmas",
    "count": null
   },
   {
-   "name": "Bağdat",
+   "name": "Snape",
    "count": null
   },
   {
-   "name": "Acun Ilıcalı",
-   "count": null
-  },
-  {
-   "name": "Kuzey Makedonya",
+   "name": "ozgurozeltamanaparadedi",
    "count": null
   }
  ],
