@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:51:16Z",
+ "updated": "2026-12-28T01:17:26Z",
  "accounts": [],
  "events": [
   {
@@ -175,39 +175,11 @@
  ],
  "trends": [
   {
+   "name": "#daha17",
+   "count": null
+  },
+  {
    "name": "#FonKrizineSonVerin",
-   "count": null
-  },
-  {
-   "name": "#TMSFiadeleriGizlemeSeffafOl",
-   "count": null
-  },
-  {
-   "name": "#daha17ᅠ",
-   "count": null
-  },
-  {
-   "name": "#YasarKaymakcıTutuklansın",
-   "count": null
-  },
-  {
-   "name": "ZalimiGör ZulmeSessizKalma",
-   "count": null
-  },
-  {
-   "name": "VandaBüyük OzgürlükYürüyüşü",
-   "count": null
-  },
-  {
-   "name": "AdaletIçin Meydanlardayız",
-   "count": null
-  },
-  {
-   "name": "#ömürusta",
-   "count": null
-  },
-  {
-   "name": "Sörloth",
    "count": null
   },
   {
@@ -215,23 +187,51 @@
    "count": null
   },
   {
-   "name": "Stajyer Çırağı Duydunuzmu",
+   "name": "Thauvin",
    "count": null
   },
   {
-   "name": "Yolun",
+   "name": "#TMSFiadeleriGizlemeSeffafOl",
    "count": null
   },
   {
-   "name": "Lookman",
+   "name": "Aras",
    "count": null
   },
   {
-   "name": "Kadınlar Türkiye Kupası",
+   "name": "#RoboskiKatliamı",
+   "count": null
+  },
+  {
+   "name": "Alperen",
+   "count": null
+  },
+  {
+   "name": "Houston",
+   "count": null
+  },
+  {
+   "name": "#TeoDen",
+   "count": null
+  },
+  {
+   "name": "Alpi",
    "count": null
   },
   {
    "name": "BurakYörük",
+   "count": null
+  },
+  {
+   "name": "OrEl",
+   "count": null
+  },
+  {
+   "name": "Serkan",
+   "count": null
+  },
+  {
+   "name": "Arsenal",
    "count": null
   }
  ],
