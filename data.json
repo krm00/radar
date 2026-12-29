@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:37:31Z",
+ "updated": "2026-12-29T07:19:55Z",
  "accounts": [],
  "events": [
   {
@@ -175,47 +175,31 @@
  ],
  "trends": [
   {
-   "name": "#FonzedeParasiniAlmadanBitmez",
+   "name": "#salı",
    "count": null
   },
   {
-   "name": "#coffeersdebut",
+   "name": "#İnanılırGibiDeğil",
    "count": null
   },
   {
-   "name": "#UzakŞehir",
+   "name": "#SPKParamızıOdeTMV",
    "count": null
   },
   {
-   "name": "#GazzeyiHisset",
+   "name": "#IsBankasıParamızıOdeTMV",
    "count": null
   },
   {
-   "name": "Arda Güler",
+   "name": "Nilüfer Apartmanı",
    "count": null
   },
   {
-   "name": "#altıüstüistanbul",
+   "name": "#Derbas",
    "count": null
   },
   {
-   "name": "Küba",
-   "count": null
-  },
-  {
-   "name": "Aleyna",
-   "count": null
-  },
-  {
-   "name": "Cristiano Ronaldo",
-   "count": null
-  },
-  {
-   "name": "MügeUğurlar SahneKesme",
-   "count": null
-  },
-  {
-   "name": "Anaparamın",
+   "name": "İstanbul Valiliği",
    "count": null
   },
   {
@@ -223,15 +207,31 @@
    "count": null
   },
   {
-   "name": "Maradona Ödülü",
-   "count": null
-  },
-  {
    "name": "Amerikan",
    "count": null
   },
   {
-   "name": "Sarı Gelin",
+   "name": "Komünizm",
+   "count": null
+  },
+  {
+   "name": "ABD'nin Küba'ya",
+   "count": null
+  },
+  {
+   "name": "Kapitalizm",
+   "count": null
+  },
+  {
+   "name": "Ferdi",
+   "count": null
+  },
+  {
+   "name": "Kaptan",
+   "count": null
+  },
+  {
+   "name": "Diaz",
    "count": null
   }
  ],
