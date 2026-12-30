@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:45:08Z",
+ "updated": "2026-12-30T06:43:39Z",
  "accounts": [],
  "events": [
   {
@@ -175,43 +175,27 @@
  ],
  "trends": [
   {
+   "name": "#Çarşamba",
+   "count": null
+  },
+  {
+   "name": "#Yazık",
+   "count": null
+  },
+  {
    "name": "#TumFonlariOcaktaTamOde",
    "count": null
   },
   {
-   "name": "#SusuzYaz",
+   "name": "Küba",
    "count": null
   },
   {
-   "name": "#SinanAteş",
+   "name": "#ReisFonzedeyeSesVerArtik",
    "count": null
   },
   {
-   "name": "#EndZionistCruelty",
-   "count": null
-  },
-  {
-   "name": "FİLİSTİN KANIYOR",
-   "count": null
-  },
-  {
-   "name": "Siyonist Zulmünü Durdur",
-   "count": null
-  },
-  {
-   "name": "Tuzlu Kahve",
-   "count": null
-  },
-  {
-   "name": "#trtfutbolanadolu",
-   "count": null
-  },
-  {
-   "name": "Osman",
-   "count": null
-  },
-  {
-   "name": "Hakan Bilal Kutlualp",
+   "name": "#YılınLalesi",
    "count": null
   },
   {
@@ -219,19 +203,35 @@
    "count": null
   },
   {
-   "name": "Wade Baldwin",
+   "name": "Günaydınlar",
    "count": null
   },
   {
-   "name": "Filistin Filistinlilere",
+   "name": "Tuzlu Kahve",
    "count": null
   },
   {
-   "name": "Benfica",
+   "name": "Siyonist Zulmünü Durdur",
    "count": null
   },
   {
-   "name": "Sağlık Bakanlığı 29",
+   "name": "FİLİSTİN KANIYOR",
+   "count": null
+  },
+  {
+   "name": "semrakuytula derhaltahliye",
+   "count": null
+  },
+  {
+   "name": "efeshine",
+   "count": null
+  },
+  {
+   "name": "akpdönemi zulümdönemi",
+   "count": null
+  },
+  {
+   "name": "talimatbitsin adaletgelsin",
    "count": null
   }
  ],
