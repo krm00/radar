@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:41:26Z",
+ "updated": "2027-01-01T07:08:20Z",
  "accounts": [],
  "events": [
   {
@@ -175,31 +175,7 @@
  ],
  "trends": [
   {
-   "name": "Mutlu",
-   "count": null
-  },
-  {
-   "name": "#YılbaşıOperasyonları",
-   "count": null
-  },
-  {
-   "name": "#millipiyango",
-   "count": null
-  },
-  {
-   "name": "Eren",
-   "count": null
-  },
-  {
-   "name": "#iyiseneler",
-   "count": null
-  },
-  {
-   "name": "Amin",
-   "count": null
-  },
-  {
-   "name": "#YılBittiFONçilesiBitmedi",
+   "name": "#FeelGaza",
    "count": null
   },
   {
@@ -207,11 +183,27 @@
    "count": null
   },
   {
-   "name": "Sanada",
+   "name": "#FreePalestine",
    "count": null
   },
   {
-   "name": "#iskadiyebiri",
+   "name": "#1Ocak2027",
+   "count": null
+  },
+  {
+   "name": "#GazzeyiHisset",
+   "count": null
+  },
+  {
+   "name": "#HerkesSussaBizSusmayız",
+   "count": null
+  },
+  {
+   "name": "Eren",
+   "count": null
+  },
+  {
+   "name": "Hoşgeldin 2027",
    "count": null
   },
   {
@@ -219,19 +211,27 @@
    "count": null
   },
   {
-   "name": "Sağlıklı",
+   "name": "#millipiyango",
    "count": null
   },
   {
-   "name": "Serdar Ortaç",
+   "name": "#HappyNewYear2027",
    "count": null
   },
   {
-   "name": "Seninde",
+   "name": "#YILBAŞI",
    "count": null
   },
   {
-   "name": "Mekke'nin Fethi",
+   "name": "#YılbaşıOperasyonları",
+   "count": null
+  },
+  {
+   "name": "#2027yılı",
+   "count": null
+  },
+  {
+   "name": "#MutluYıllar2027",
    "count": null
   }
  ],
